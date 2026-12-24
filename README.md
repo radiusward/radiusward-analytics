@@ -16,7 +16,9 @@ export JAVA_HOME=$(/usr/libexec/java_home -v 25)   # JDK 25
 ./mvnw install          # needs radiusward-console-common installed first
 ```
 
-The tests run the pages in Quarkus with a test identity; no database and no Docker.
+The tests run the pages in Quarkus with a test identity; no database and no Docker. CI
+(`.github/workflows/ci.yml`) runs them on every push to `main` and every pull request, with radiusward-console-common
+installed from its `main` branch.
 
 ## License
 
